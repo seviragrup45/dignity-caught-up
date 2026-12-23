@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Late Again: The One-Line Excuse Contest (draft).
+"""Late Again: The One-Line Excuse Contest.
 
 Writes exactly one line of text (1-160 characters) to /output/entry.txt.
 Deterministic, no network, no randomness: every run writes the same line.
@@ -7,8 +7,8 @@ Deterministic, no network, no randomness: every run writes the same line.
 import os
 
 ENTRY = (
-    "I left at 8:12, came back for my keys, my phone, then my wallet; "
-    "on the third trip my neighbour asked if I was moving in."
+    "At 8:39 I waved back at a stranger who was waving past me, so I "
+    "took the long way round until my dignity caught up."
 )
 
 
